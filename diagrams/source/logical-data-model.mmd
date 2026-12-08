@@ -1,0 +1,34 @@
+erDiagram
+ PROSPECT ||..o{ OPPORTUNITY : owns
+ OPPORTUNITY ||..o{ ASSESSMENT : has
+ ASSESSMENT ||..o{ VISIT_ANALYSIS : contains
+ ASSESSMENT ||..o{ ECONOMIC_INPUT : contains
+ ASSESSMENT ||..o| COMMERCIAL_DECISION : supports
+ PROSPECT {
+ string Prospect_ID PK
+ }
+ OPPORTUNITY {
+ string Opportunity_ID PK
+ string Prospect_ID FK
+ }
+ ASSESSMENT {
+ string Assessment_ID PK
+ string Opportunity_ID FK
+ string Status "Draft / Finalized"
+ }
+ VISIT_ANALYSIS {
+ string Visit_Analysis_ID PK
+ string Assessment_ID FK
+ }
+ ECONOMIC_INPUT {
+ string Economic_Input_ID PK
+ string Assessment_ID FK
+ string Input_Type "UNIQUE (Assessment ID, Input Type)"
+ }
+ COMMERCIAL_DECISION {
+ string Decision_ID PK
+ string Assessment_ID FK, UK "Requires Finalized Assessment"
+ }
+%% Selected keys only; types are illustrative diagram syntax, not physical schema.
+%% Economic Input UNIQUE (Assessment ID, Input Type).
+%% Commercial Decision requires Finalized Assessment.

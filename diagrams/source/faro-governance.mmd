@@ -1,0 +1,7 @@
+flowchart TD
+ A[Diagnose: read-only impact analysis] --> B[Specify: scope and acceptance criteria]
+ B --> C[Authorize: explicit human approval]
+ C --> D[Implement: targeted change and rollback record]
+ D --> E[Verify: structural readback and Human QA]
+ E -->|Checks passed| F[Accept: human acceptance and handover]
+ E -->|Defect or failed check| A

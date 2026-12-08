@@ -1,0 +1,17 @@
+# Local operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+~$*
+.env
+.env.*
+# Private working material must also stay outside the repository
+private/
+internal/
+raw-qa/
+*.docx
+*.xlsx
+*.zip
+*.pptx

@@ -1,0 +1,10 @@
+flowchart TD
+ D[Draft] -->|Finalize| V{Finalization allowed?}
+ V -->|No| B[Blocked feedback] -->|Return to Draft| D
+ V -->|Yes| C["Confirmation (interaction)"]
+ C -->|Cancel| D
+ C -->|Confirm| F[Finalized]
+ F -->|Optional| O["Optional Commercial Decision<br/>Separate record"]
+ O -->|Save Decision| Q{Decision inputs valid?}
+ Q -->|No| M[Required fields feedback] -->|Return| O
+ Q -->|Yes| Z["Commercial Decision Saved<br/>Terminal guided presentation"]
