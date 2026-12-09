@@ -32,7 +32,7 @@ A canonical recommendation variable is the commercial value. Three visual Boolea
 
 ![Recorded decision](../evidence/screenshots/IMG-08_Commercial_Decision_Saved.png)
 
-The terminal screen demonstrates recorded values and read-only presentation, not persistent storage. The live prototype link is withheld until sharing permissions and accessible content are reviewed.
+The terminal screen demonstrates recorded values and read-only presentation, not persistent storage. [Open the guided prototype (Figma)](https://www.figma.com/proto/iFw0Mlrundcd48ecgLX5Pe/FPTV-%E2%80%94-Working-Copy-%E2%80%94-Corrections-V1?node-id=120-293&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A293&show-proto-sidebar=0).
 
 ---
 Source basis: Design Rationale V0.7 §§10–15; Release Record V1.1 §§4, 11; Runtime Evidence V2. Curated derivative of the accepted Post-CR-001 configuration.
