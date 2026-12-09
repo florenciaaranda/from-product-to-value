@@ -2,7 +2,7 @@
 
 [← Case overview](../README.md)
 
-Original Present screenshots from Runtime Evidence V2. All scenarios are synthetic. Historical screens 01–04 were reused because they were outside CR-001 modifications. The later captures show the refined configuration. These are publication candidates, not a new test execution. IMG-05 is a technical QA example requiring explicit publication review.
+Original Present screenshots from Runtime Evidence V2. All scenarios are synthetic. Historical screens 01–04 were reused because they were outside CR-001 modifications. The later captures show the refined configuration. These are selected publication evidence, not a new test execution. IMG-05 is a technical QA example explicitly authorized for publication by the project owner on 9 December 2026.
 
 | Image | Observed behaviour | Source qualification | Dimensions |
 |---|---|---|---|
