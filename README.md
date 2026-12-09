@@ -10,6 +10,10 @@ I designed a structured decision-support journey for livestock technology pre-sa
 
 *Actual runtime capture. Synthetic demonstration; estimates are not realized savings.*
 
+[**Launch the guided interactive prototype (Figma)**](https://www.figma.com/proto/iFw0Mlrundcd48ecgLX5Pe/FPTV-%E2%80%94-Working-Copy-%E2%80%94-Corrections-V1?node-id=120-293&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=120%3A293&show-proto-sidebar=0)
+
+The demo follows a predefined synthetic scenario, not a general-purpose application.
+
 ## Project at a glance
 
 | Dimension | Scope |
@@ -71,7 +75,7 @@ The 560 checks include repeated verification, regression and targeted structural
 
 [Explore my professional portfolio](https://florenciaaranda.github.io/).
 
-This repository contains documentation and design evidence, not executable application source code. A direct prototype link is subject to a separate sharing-permission review.
+This repository contains documentation and design evidence, not executable application source code.
 
 ## Intellectual Property
 
