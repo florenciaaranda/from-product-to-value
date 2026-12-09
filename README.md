@@ -67,6 +67,16 @@ The 560 checks include repeated verification, regression and targeted structural
 
 ## Author
 
-**Florencia Aranda** — Business Systems Analysis · Process Architecture · Digital Transformation.
+**Florencia Aranda** — Business Systems Analysis · Business Process Design · Digital Transformation.
 
-The public website and interactive prototype links will be added after permission and publication review. This repository contains documentation and design evidence, not executable application source code.
+[Explore my professional portfolio](https://florenciaaranda.github.io/).
+
+This repository contains documentation and design evidence, not executable application source code. A direct prototype link is subject to a separate sharing-permission review.
+
+## Intellectual Property
+
+© 2026 Florencia Aranda. All rights reserved to the extent applicable.
+
+FARO and From Product to Value are independent professional portfolio work developed with AI assistance. No additional license to reproduce, redistribute, adapt or commercially exploit the materials is granted, except as permitted by applicable law and GitHub's Terms of Service. Third-party rights, where applicable, remain with their respective holders.
+
+All demonstration scenarios and data are synthetic.
